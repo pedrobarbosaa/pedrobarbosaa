@@ -1,70 +1,71 @@
 # Olá! Eu sou Pedro Henrique 👋
-
-💻 **Desenvolvedor de Software | Web & Full Stack**
-
-Sou formado em **Análise e Desenvolvimento de Sistemas** e tenho experiência profissional na área de tecnologia, atuando com **suporte de TI, automação de processos, ferramentas de BI, redes, backups e desenvolvimento de soluções**.
-
-Atualmente, estou direcionando minha carreira para **Desenvolvimento Web**, com foco no ecossistema JavaScript e no desenvolvimento de aplicações modernas.
-
-Tenho estudado continuamente **JavaScript, React e Vue.js**, além de desenvolver projetos práticos para consolidar meus conhecimentos e evoluir como desenvolvedor.
-
-Também sou formado em **História (Licenciatura)**, formação que contribuiu para o desenvolvimento de habilidades como comunicação, organização, análise e resolução de problemas.
-
+ 
+### 💻 Suporte de TI & Desenvolvimento de Software | SQL · Automação · Sistemas
+ 
+Sou formado em **Análise e Desenvolvimento de Sistemas** (UniCEUB) e atuo nas duas pontas da tecnologia: **resolvendo problemas de usuários e infraestrutura** no suporte e **construindo soluções** como desenvolvedor. Essa combinação me ajuda a entender tanto o sistema quanto quem usa o sistema.
+ 
+Também sou licenciado em **História**, o que me deu boa comunicação, organização e capacidade de análise, habilidades que uso todos os dias no atendimento e na documentação técnica.
+ 
 ---
-
-## 🚀 Tecnologias
-
-### Frontend
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="45" height="45" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="45" height="45" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="45" height="45" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="45" height="45" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="45" height="45" />
-
-### Backend & Database
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="45" height="45" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="45" height="45" />
-
-### Ferramentas
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45" height="45" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="45" height="45" />
-
----
-
+ 
 ## 💼 Experiência
-
-Minha experiência profissional em tecnologia inclui atuação com:
-
-- 🖥️ **Suporte de TI** — hardware, software e atendimento a usuários;
-- 🌐 **Infraestrutura** — conhecimentos em redes, backups e monitoramento;
-- 📊 **BI e Automação** — utilização de ferramentas de BI e desenvolvimento de soluções para automatização de processos;
-- 💻Desenvolvimento de Software — desenvolvimento de soluções para demandas internas, automatização de processos e melhoria de atividades existentes.
-
-Atualmente, meu foco está no desenvolvimento de software e na construção de projetos que me permitam aplicar e aprofundar meus conhecimentos.
-
+ 
+| Cargo | Empresa | Período | Destaques |
+| --- | --- | --- | --- |
+| Desenvolvedor Full Stack Júnior | AppService | 10/2024 – 01/2026 | JavaScript, C# e SQL Server em soluções para demandas internas e automação de processos |
+| Estagiário – Segurança Cibernética | ANAC | 2023 – 2024 | Relatórios de cibersegurança e automação de fluxos com Power Automate |
+| Assistente de TI | Adven Tecnologia | 07/2026 – 09/2026 | Suporte presencial e remoto (AnyDesk), hardware, formatação e monitoramento com Zabbix |
+ 
 ---
-
-## 📚 Estudos e Projetos
-
-Utilizo este GitHub para documentar minha evolução como desenvolvedor, registrar estudos e desenvolver projetos práticos.
-
-### Atualmente estudando
-
-- JavaScript
-- React
-- Desenvolvimento Web
-- Vue.js
-- C#
+ 
+## 🛠️ Tecnologias
+ 
+**Desenvolvimento**
+ 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+ 
+**Banco de dados**
+ 
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+ 
+**Suporte, infraestrutura e automação**
+ 
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white)
+![AnyDesk](https://img.shields.io/badge/AnyDesk-EF443B?style=for-the-badge&logo=anydesk&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+ 
+---
+ 
+## 📜 Certificações e idiomas
+ 
+- 🔐 Certificados de Cibersegurança – **Cisco** (2024)
+- 🎓 Novas Tecnologias para a Transformação Digital – **Escola Virtual.Gov** (30h, 2022)
+- 🎓 Internet das Coisas (IoT) aplicada para resolução de desafios – **Escola Virtual.Gov** (15h, 2022)
+- 🇺🇸 Inglês **B2** – certificação **TOEFL ITP**
+ 
+---
+ 
+## 📂 Projetos em destaque
+ 
+| Projeto | Descrição | Tecnologias |
+| --- | --- | --- |
+| [sql-helpdesk-estudos](https://github.com/pedrobarbosaa/sql-helpdesk-estudos) | Banco de dados de um sistema de chamados (help desk) com exercícios progressivos de consultas | SQL Server |
+---
+ 
+## 📚 Estudando agora
+ 
+- React e desenvolvimento front-end
 - APIs e integração entre sistemas
-- Git e boas práticas de desenvolvimento
-
-Estou também mantendo repositórios específicos para estudos, exercícios e projetos, buscando construir uma base sólida e evoluir progressivamente para aplicações mais completas.
-
+ 
 ---
-
-## 📫 Como me encontrar
-
-<a href="https://www.linkedin.com/in/pedro-henrique-de-sousa-barbosa-475a55148/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="mailto:pedro.sousarbarbosa26@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
+ 
+## 📫 Contato
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedrohenriquedesousa)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedro.sousabarbosa26@gmail.com)
+ 
